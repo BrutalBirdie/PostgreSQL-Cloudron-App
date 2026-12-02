@@ -1,3 +1,6 @@
+[1.5.13]
+* Update golang:1.27.4-trixie Docker digest to 0265811
+
 [1.5.12]
 * Update golang:1.27.4-trixie Docker digest to 4309855
 
