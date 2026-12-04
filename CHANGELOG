@@ -1,3 +1,6 @@
+[1.5.15]
+* Update module github.com/coreos/go-oidc/v3 to v3.22.0
+
 [1.5.14]
 * Update cloudron/base Docker tag to v6.0.2
 
