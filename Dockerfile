@@ -9,7 +9,7 @@ RUN go test ./... && CGO_ENABLED=0 go build -trimpath -ldflags="-s -w" -o /out/p
 FROM cloudron/base:6.0.2@sha256:3b2c72e405f6e04abd52d22fc285e08710df9e6bdaef3c1850b0c27f00d5bc7b
 
 # renovate: datasource=deb depName=postgresql-18
-ARG POSTGRESQL_VERSION=18.6-0ubuntu0.26.04.1
+ARG POSTGRESQL_VERSION=18.7-0ubuntu0.26.04.1
 
 # links the GHCR package to the repo - https://docs.github.com/en/packages/learn-github-packages/connecting-a-repository-to-a-package
 LABEL org.opencontainers.image.source=https://github.com/BrutalBirdie/PostgreSQL-Cloudron-App
