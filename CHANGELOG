@@ -1,3 +1,6 @@
+[1.5.18]
+* Update golang:1.27.5-trixie Docker digest to 0927a69
+
 [1.5.17]
 * Update golang Docker tag to v1.27.5
 
